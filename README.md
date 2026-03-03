@@ -1,16 +1,9 @@
-# myapp
+## MI PROMP
+En base a este proyecto de github: https://github.com/Mulato-Aaron/Act12-3-pantallas-navegacion/tree/master añade las siguientes pantallas como: juego.dart, editarperfil.dart y password.dart respectivamente
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="365" height="600" alt="image" src="https://github.com/user-attachments/assets/ad85bc61-c228-401d-9411-98e61181a98a" />
+<img width="357" height="610" alt="image" src="https://github.com/user-attachments/assets/e929f82f-1453-4ff0-9253-0a4522d82ae2" />
+<img width="356" height="602" alt="image" src="https://github.com/user-attachments/assets/a73d3f42-41e2-4f9d-8c74-4b2cf9b3cb96" />
+<img width="362" height="605" alt="image" src="https://github.com/user-attachments/assets/84715abe-9df6-4e0c-90ed-1696c53a3b7e" />
+<img width="353" height="603" alt="image" src="https://github.com/user-attachments/assets/1bfa9e40-4f58-49c0-a161-c8a8b59acabd" />
+<img width="359" height="602" alt="image" src="https://github.com/user-attachments/assets/158b8685-cabf-4ac6-801c-4cb2a76c0264" />
